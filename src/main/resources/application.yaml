@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: springboot-generator-table-json
+main:
+  allow-bean-definition-overriding:
+    true datasource:
+      url:
+        jdbc:sqlserver://10.2.20.10:1433;instanceName=PLCRIMSDB1_SYS;databaseName=VUCDB;encrypt=true;trustServerCertificate=true driver-class-name:
+          com.microsoft.sqlserver.jdbc.SQLServerDriver username:
+            PLCRIMSDB1_SYS password: passw0rd
+            url: jdbc:sqlserver://10.2.251.175:1433;instanceName=tlmigrator_usr;databaseName=CRIMSDEV;encrypt=true;trustServerCertificate=true
+            driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+            username: tlmigrator_usr
+            password: P@ssw0rd
+            hikari:
+            maximum-pool-size:
+            10 auto-commit:
+            false minimum-idle:
+              5 idle-timeout:
+                30000 max-lifetime:
+                  1800000 jpa:
+                    database-platform:
+                      org.hibernate.dialect.SQLServerDialect hibernate:
+                        ddl-auto:
+                          none show-sql:
+                            false server:
+                              port:
+                                ${PORT:8990} table:
+                                  extract:
+                                    fetch-size:
+                                      10000 output-dir:
+                                        \\10.100.27.17\FITPRODataTest\VUC\JohnRay max-file-size-mb:
+                                          50 xml:
+                                            file:
+                                              encoding: UTF-8
